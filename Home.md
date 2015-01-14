@@ -1,1 +1,1 @@
-Welcome to the chrysler wiki!
+Welcome to GothamSass wiki where we aim to document important things such as processes and contribution guidelines. If you're looking for something and don't see it here, please [open an issue](https://github.com/GothamSass/chrysler/issues). See our [guidelines for the issue tracker](issue-tracker). 
