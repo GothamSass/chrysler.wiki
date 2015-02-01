@@ -39,7 +39,7 @@ Limit all lines to a maximum of 80 characters.
 
 Write ``@extend`` statements first, followed by mixins (``@include``), properties sorted in alphabetical order and nested properties.
 
-CSS property sort order follows best practices declared by `CSSComb` Let machines do the hard work; CSSComb is available in many flavors for your editor of choice.
+CSS property sort order follows best practices declared by [Mdo's Code Style](http://mdo.github.io/code-guide/).
 
 ## Quotes
 
