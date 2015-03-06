@@ -43,6 +43,10 @@ CSS property sort order follows best practices declared by [Mdo's Code Style](ht
 
 ```
 .declaration-order {
+  /* Extend/Inheritances & Mixins*/
+  @extend my-extend;
+  @include my-mixin();
+
   /* Positioning */
   position: absolute;
   top: 0;
