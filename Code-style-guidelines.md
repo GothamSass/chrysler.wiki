@@ -77,7 +77,7 @@ CSS property sort order follows best practices declared by [Mdo's Code Style](ht
   opacity: 1;
 }
 ```
-Checkout [CSS Architecture Example](/CSS-Architecture-Example) here.
+Checkout [../CSS Architecture Example](/CSS-Architecture-Example) here.
 
 ## Quotes
 
