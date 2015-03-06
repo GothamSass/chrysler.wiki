@@ -41,7 +41,8 @@ Write ``@extend`` statements first, followed by mixins (``@include``), propertie
 
 CSS property sort order follows best practices declared by [Mdo's Code Style](http://mdo.github.io/code-guide/).
 
-``.declaration-order {
+```
+.declaration-order {
   /* Positioning */
   position: absolute;
   top: 0;
@@ -69,7 +70,8 @@ CSS property sort order follows best practices declared by [Mdo's Code Style](ht
 
   /* Misc */
   opacity: 1;
-}``
+}
+```
 
 ## Quotes
 
