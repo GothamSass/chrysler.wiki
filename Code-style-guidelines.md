@@ -41,6 +41,36 @@ Write ``@extend`` statements first, followed by mixins (``@include``), propertie
 
 CSS property sort order follows best practices declared by [Mdo's Code Style](http://mdo.github.io/code-guide/).
 
+`.declaration-order {
+  /* Positioning */
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 100;
+
+  /* Box-model */
+  display: block;
+  float: right;
+  width: 100px;
+  height: 100px;
+
+  /* Typography */
+  font: normal 13px "Helvetica Neue", sans-serif;
+  line-height: 1.5;
+  color: #333;
+  text-align: center;
+
+  /* Visual */
+  background-color: #f5f5f5;
+  border: 1px solid #e5e5e5;
+  border-radius: 3px;
+
+  /* Misc */
+  opacity: 1;
+}`
+
 ## Quotes
 
 Use single quotes ` ' ' `. URLs should always be enclosed within quotes.
